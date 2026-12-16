@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://housemoversmelbourne.com.au/sitemap.xml

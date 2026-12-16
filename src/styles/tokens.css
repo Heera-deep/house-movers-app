@@ -1,0 +1,47 @@
+:root {
+  /* Core brand palette inspired by design reference */
+  --color-forest-950: #062c17;
+  --color-forest-900: #083a1e;
+  --color-forest-800: #0b4b27;
+  --color-forest-700: #0f5b2e;
+  --color-forest-600: #146c38;
+
+  --color-neon-500: #00e05a;
+  --color-neon-400: #29ed78;
+  --color-neon-600: #00c44e;
+  --color-neon-soft: rgba(0, 224, 90, 0.14);
+
+  --color-white: #ffffff;
+  --color-surface-light: #f3f4f4;
+  --color-surface-card: #f8f9f9;
+  --color-surface-mint: #ebf7ef;
+  --color-border-subtle: #e2e6e3;
+
+  --color-ink-900: #111613;
+  --color-ink-700: #2c3530;
+  --color-ink-600: #4d5852;
+  --color-ink-400: #6f7c75;
+
+  --color-gold: #f5b400;
+  --color-festive-red: #b91c1c;
+
+  /* Radii & Shadows */
+  --radius-sm: 12px;
+  --radius-md: 18px;
+  --radius-lg: 24px;
+  --radius-xl: 28px;
+  --radius-pill: 9999px;
+
+  --shadow-soft: 0 10px 30px -10px rgba(8, 58, 30, 0.1);
+  --shadow-card: 0 16px 40px -16px rgba(11, 75, 39, 0.14);
+  --shadow-glow: 0 12px 28px -6px rgba(0, 224, 90, 0.42);
+
+  /* Typography */
+  --font-display: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  --font-body: 'Inter', system-ui, -apple-system, sans-serif;
+
+  /* Layout */
+  --container-max: 1280px;
+  --section-py-mobile: 56px;
+  --section-py-desktop: 92px;
+}
