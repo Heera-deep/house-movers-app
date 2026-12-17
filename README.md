@@ -1,59 +1,99 @@
-# House Movers Melbourne — Home Page Redesign
+# House Movers Melbourne — Homepage Redesign
 
-A mobile-first, animated React + Vite single-page home page redesign for **House Movers Melbourne** (`https://housemoversmelbourne.com.au/`), keeping the exact business name, phone number, email, office address, services, reviews, suburbs, and FAQs from the live site.
+A modern, mobile-first homepage redesign concept for **House Movers Melbourne**, an Australian moving and removal services business. Built as a responsive, animated single-page React application, the project focuses on clear service information, an accessible browsing experience, and polished visual interactions.
 
-## Tech Stack
+> **Project scope:** This repository contains a frontend homepage redesign concept—not the business's official live website, a multi-page platform, or a complete booking system.
 
-- **Framework**: React 19 + Vite + TypeScript (SPA, no Next.js, no SSR, no backend)
-- **UI Library**: Material UI (`@mui/material`, `@emotion/react`, `@emotion/styled`) + custom CSS tokens (`src/styles/tokens.css`, `src/styles/global.css`)
-- **Animations**: GSAP + ScrollTrigger, Framer Motion, custom animated SVG icons, lightweight adaptive canvas snow effect
-- **Carousel**: Swiper (`Autoplay`, `Navigation`, `Pagination`)
-- **Fonts**: Self-hosted `@fontsource/plus-jakarta-sans` (headings) + `@fontsource/inter` (body), `font-display: swap`
-- **Icons**: Lucide React + custom animated SVGs
-- **SEO**: `react-helmet-async` meta tags, canonical URL, Open Graph/Twitter cards, JSON-LD (`MovingCompany`, `Service` ItemList, `FAQPage`, `AggregateRating`)
+## Overview
 
-## Setup & Scripts
+The design brings together an engaging hero section, service listings, local coverage information, customer reviews, and a quote enquiry interface. Smooth motion, responsive layouts, and structured content help present the business consistently across screen sizes.
+
+**Original business website:** [housemoversmelbourne.com.au](https://housemoversmelbourne.com.au/)
+
+## Key Features
+
+- **Responsive, mobile-first layout** — Designed for phones, tablets, and desktop screens.
+- **Animated interface** — GSAP, ScrollTrigger, and Framer Motion for motion and scroll effects.
+- **Services and service areas** — Dedicated sections for removal services and Melbourne coverage.
+- **Quote enquiry interface** — Frontend form section for requesting a moving quote.
+- **Customer-focused content** — Reviews, FAQs, pricing information, and process overview.
+- **Polished visual details** — Interactive components, carousel functionality, and seasonal visual effects.
+- **SEO foundations** — Metadata, social sharing tags, and structured-data components.
+- **Accessibility considerations** — Semantic page structure, responsive controls, and reduced-motion styling.
+
+## Technology Stack
+
+| Category | Technologies |
+| --- | --- |
+| Core | React 19, TypeScript, Vite |
+| Interface | Material UI, Emotion, CSS |
+| Animation | GSAP, ScrollTrigger, Framer Motion |
+| Carousel | Swiper |
+| Icons | Lucide React, SVG |
+| Typography | Plus Jakarta Sans, Inter |
+| SEO | React Helmet Async, JSON-LD |
+
+## Getting Started
+
+### Prerequisites
+
+- Node.js and npm
+
+### Run locally
 
 ```bash
+git clone https://github.com/Heera-deep/house-movers.git
+cd house-movers
 npm install
-npm run dev      # Start local Vite dev server
-npm run build    # Type-check with tsc -b and build production bundle into dist/
-npm run preview  # Preview the production build locally
-npm run lint     # Run oxlint checks
+npm run dev
 ```
 
-## Folder Structure
+Open the local URL shown by Vite in your terminal.
+
+### Available commands
+
+| Command | Description |
+| --- | --- |
+| `npm run dev` | Start the development server |
+| `npm run build` | Type-check and generate the production build |
+| `npm run preview` | Preview the production build locally |
+| `npm run typecheck` | Run TypeScript checks |
+
+## Project Structure
 
 ```text
-public/
-  favicon.svg        # Custom SVG brand favicon
-  logo.webp          # Public logo reference for structured data
-  og-image.webp      # Open Graph preview photo
-  robots.txt         # Crawler directives
-  sitemap.xml        # Sitemap XML
-src/
-  assets/images/     # Optimized WebP images downloaded from housemoversmelbourne.com.au
-  components/        # All 15 page sections + Loader, SnowEffect, BackToTop, StickyCTA, SeoHead
-  data/              # Single source of truth for business details, services, reviews, FAQs, suburbs
-  styles/            # Design tokens, MUI theme, and global responsive styles
+├── public/              # Favicon, social preview, robots.txt, sitemap
+├── src/
+│   ├── assets/          # Project images and other assets
+│   ├── components/      # Homepage sections and UI components
+│   ├── data/            # Business information, services, areas, reviews, FAQs
+│   ├── styles/          # Design tokens, theme, and global styles
+│   ├── App.tsx          # Main application component
+│   └── main.tsx         # Application entry point
+├── index.html
+├── package.json
+└── vite.config.ts
 ```
 
-## How to Edit Business Content
+## Content & Customization
 
-All business details and copy live in `src/data/`:
+Website content is organized under `src/data/` to keep business information separate from presentation components:
 
-- **`src/data/business.ts`**: Business name, phone (`0452 111 011`), email (`info@housemoversmelbourne.com.au`), address (`Healesville Rd, Truganina VIC 3029`), operating hours, Christmas & New Year promo banner, hero copy & trust badges, About Us, Why Choose Us, Pricing tiers, Process steps, and `formActionEndpoint` for connecting the quote form.
-- **`src/data/services.ts`**: Exact 6 service offerings and descriptions.
-- **`src/data/reviews.ts`**: Customer testimonials and aggregate rating metadata.
-- **`src/data/areas.ts`**: Featured suburbs and full Greater Melbourne / Victoria coverage lists.
-- **`src/data/faqs.ts`**: FAQ questions and answers (automatically synced to the `FAQPage` JSON-LD schema).
+- `business.ts` — Contact information, business copy, and promotional content.
+- `services.ts` — Service descriptions.
+- `areas.ts` — Service locations and coverage.
+- `reviews.ts` — Customer review content.
+- `faqs.ts` — Frequently asked questions.
+- `media.ts` — Media-related data.
 
-## Image Optimization & Credits
+Design tokens and shared styling are defined in `src/styles/`. Homepage sections can be maintained in `src/components/`.
 
-All photography and the brand logo were sourced directly from the live `https://housemoversmelbourne.com.au/` website and converted to optimized `.webp` files in `src/assets/images/` with explicit `width` and `height` attributes to eliminate layout shift (CLS). The hero image uses `fetchPriority="high"` while below-the-fold images use `loading="lazy"`.
+## SEO & Performance
 
-## SEO & Accessibility Notes
+The project includes a dedicated SEO component, structured metadata, local-business schema markup, social sharing assets, and a responsive image-led layout. It also includes reduced-motion considerations for visitors who prefer fewer animations.
 
-- Single `<h1>` in the hero with clean `<h2>` / `<h3>` hierarchy across semantic `<header>`, `<nav>`, `<main>`, `<section>`, and `<footer>` landmarks.
-- Interactive controls respect `min-height: 44px` tap targets on mobile and `prefers-reduced-motion`.
-- `SeoHead.tsx` renders `MovingCompany`, `ItemList` (`Service`), `AggregateRating`, and `FAQPage` JSON-LD schemas alongside canonical, Open Graph, and Twitter tags.
+## Important Notes
+
+This project demonstrates a **single-page frontend design**. The quote form is a UI feature and should not be assumed to submit real enquiries without a configured working endpoint. No backend, payment processing, or booking management system is included.
+
+Business branding and imagery are associated with House Movers Melbourne and used here as part of the redesign concept. This repository is not presented as the official business website.
