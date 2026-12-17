@@ -4,6 +4,10 @@ A modern, mobile-first homepage redesign concept for **House Movers Melbourne**,
 
 > **Project scope:** This repository contains a frontend homepage redesign concept—not the business's official live website, a multi-page platform, or a complete booking system.
 
+## Live Demo
+
+[View the deployed website](https://house-movers-mel.vercel.app/)
+
 ## Overview
 
 The design brings together an engaging hero section, service listings, local coverage information, customer reviews, and a quote enquiry interface. Smooth motion, responsive layouts, and structured content help present the business consistently across screen sizes.
