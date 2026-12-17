@@ -8,8 +8,6 @@ A modern, mobile-first homepage redesign concept for **House Movers Melbourne**,
 
 The design brings together an engaging hero section, service listings, local coverage information, customer reviews, and a quote enquiry interface. Smooth motion, responsive layouts, and structured content help present the business consistently across screen sizes.
 
-**Original business website:** [housemoversmelbourne.com.au](https://housemoversmelbourne.com.au/)
-
 ## Key Features
 
 - **Responsive, mobile-first layout** — Designed for phones, tablets, and desktop screens.
